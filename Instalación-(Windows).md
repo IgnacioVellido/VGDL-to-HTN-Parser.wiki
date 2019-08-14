@@ -44,6 +44,6 @@ funciona=true
 (El programa mostrará como salida: (parameter funciona = true) )
 ```
 
-Para ver los diferentes comandos del make ver la página de la [Wiki]
+Para ver los diferentes comandos del make ver la página de la [Wiki](https://github.com/IgnacioVellido/antlr-vgdl/wiki/Make-options)
 
 Para las diferentes opciones de ANTLR, ver la [guía oficial](https://github.com/antlr/antlr4/blob/master/doc/getting-started.md).
