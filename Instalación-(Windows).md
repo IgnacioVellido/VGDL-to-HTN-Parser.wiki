@@ -1,5 +1,7 @@
 # Prerrequisitos
 ## Instalar Java
+Es necesario el compilador de java para ANTLR, se requiere la versión 1.6 o una superior.
+
 ## Instalar ANTLR
 Preferiblemente la versión 4, no se ha probado con otras versiones.
 
