@@ -27,10 +27,21 @@ Resumiendo la [guía oficial](https://github.com/antlr/antlr4/blob/master/doc/ge
     C:\Program Files\Java\libs\
     ```
 
-Para probar el funcionamiento:
-
 # Configurando antlr-vgdl
 1. Descargar el repositorio
 2. Descomprimir
-3. Añadir la carpeta descomprimida a la variable PATH
-    - ...
+3. Añadir la carpeta descomprimida a la variable CLASSPATH
+
+Para comprobar que funciona, situados con la línea de comandos en esa carpeta, ejecutar:
+```
+> make.bat buildrun parameter
+(Se introduce una línea para parsear, por ejemplo)
+funciona=true
+(Pulsamos Ctrl+Z para indicar que esa es la entrada al parser)
+^Z
+(El programa mostrará como salida: (parameter funciona = true) )
+```
+
+Para ver los diferentes comandos del make ver la página de la [Wiki]
+
+Para las diferentes opciones de ANTLR, ver la [guía oficial](https://github.com/antlr/antlr4/blob/master/doc/getting-started.md).
