@@ -4,7 +4,7 @@
 
 Ejecutando desde la línea de comandos:
 
-`> make.bat <opción> <regla a comprobar>`
+`> make.bat <opción> <regla a comprobar> <archivo vgdl>`
 
 
 El archivo `make.bat` cuenta con las siguientes opciones:
